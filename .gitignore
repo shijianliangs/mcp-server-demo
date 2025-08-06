@@ -1,0 +1,11 @@
+.idea
+.DS_Store
+.vscode
+logs/
+cmd/generate.go
+cmd/docs.go
+*debug*
+*_test.go
+temp/
+mcp-server-*
+*.sh
